@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Jithu Manikandakumar — Creative Developer</title>
-<meta name="description" content="Personal portfolio of Jithu Manikandakumar, Computer Science graduate interested in web development, Python and machine learning.">
+<title>Jithu Manikandakumar — Dark Editorial Portfolio</title>
+<meta name="description" content="Jithu Manikandakumar — Computer Science graduate, developer and technology enthusiast.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,13 +13,14 @@
 
 <style>
 :root {
-    --bg: #eeeDE6;
-    --paper: #f8f7f1;
-    --ink: #171714;
-    --muted: #77776f;
-    --orange: #ff5b28;
-    --lime: #d7fa63;
-    --line: rgba(23,23,20,.16);
+    --bg: #0c0c0b;
+    --paper: #151513;
+    --card: #191917;
+    --ink: #f3f0e8;
+    --muted: #929188;
+    --orange: #ff6235;
+    --lime: #d5f36a;
+    --line: rgba(255,255,255,.12);
     --mono: 'DM Mono', monospace;
     --sans: 'DM Sans', sans-serif;
     --display: 'Space Grotesk', sans-serif;
@@ -57,7 +58,7 @@ button {
     color: white;
 }
 
-/* CUSTOM SCROLLBAR */
+/* SCROLLBAR */
 
 ::-webkit-scrollbar {
     width: 7px;
@@ -75,8 +76,8 @@ button {
 
 .topbar {
     height: 35px;
-    background: var(--ink);
-    color: white;
+    background: var(--orange);
+    color: #111;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -84,10 +85,7 @@ button {
     font-family: var(--mono);
     font-size: 10px;
     letter-spacing: 1px;
-}
-
-.topbar span:last-child {
-    color: var(--lime);
+    font-weight: 500;
 }
 
 /* NAVIGATION */
@@ -101,8 +99,8 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgba(238,237,230,.93);
-    backdrop-filter: blur(15px);
+    background: rgba(12,12,11,.91);
+    backdrop-filter: blur(18px);
     border-bottom: 1px solid var(--line);
 }
 
@@ -127,7 +125,7 @@ nav {
 .nav-links a {
     font-size: 12px;
     font-weight: 600;
-    color: #56564f;
+    color: var(--muted);
     transition: .3s;
 }
 
@@ -137,7 +135,7 @@ nav {
 
 .nav-contact {
     padding: 12px 18px;
-    border: 1px solid var(--ink);
+    border: 1px solid var(--line);
     border-radius: 30px;
     font-size: 11px;
     font-weight: 700;
@@ -145,19 +143,21 @@ nav {
 }
 
 .nav-contact:hover {
-    background: var(--ink);
-    color: white;
+    background: var(--lime);
+    color: #111;
+    border-color: var(--lime);
 }
 
 .menu-btn {
     display: none;
     border: none;
     background: transparent;
+    color: white;
     font-size: 25px;
     cursor: pointer;
 }
 
-/* GLOBAL LAYOUT */
+/* COMMON */
 
 .container {
     width: 88%;
@@ -257,6 +257,7 @@ section {
     font-size: 12px;
     letter-spacing: 1px;
     margin-top: 35px;
+    color: var(--lime);
 }
 
 .hero-bottom {
@@ -268,7 +269,7 @@ section {
 }
 
 .hero-description {
-    color: #65655e;
+    color: var(--muted);
     max-width: 430px;
     font-size: 14px;
     line-height: 1.9;
@@ -286,7 +287,7 @@ section {
     justify-content: center;
     gap: 12px;
     padding: 15px 23px;
-    border: 1px solid var(--ink);
+    border: 1px solid var(--line);
     border-radius: 3px;
     font-size: 11px;
     font-weight: 700;
@@ -294,23 +295,24 @@ section {
 }
 
 .btn-dark {
-    background: var(--ink);
-    color: white;
+    background: var(--orange);
+    color: #111;
+    border-color: var(--orange);
 }
 
 .btn-dark:hover {
-    background: var(--orange);
-    border-color: var(--orange);
+    background: var(--lime);
+    border-color: var(--lime);
     transform: translateY(-3px);
 }
 
 .btn-light:hover {
-    background: var(--ink);
-    color: white;
+    background: white;
+    color: #111;
     transform: translateY(-3px);
 }
 
-/* INITIALS VISUAL */
+/* INITIALS */
 
 .initials-wrap {
     position: relative;
@@ -341,7 +343,7 @@ section {
     content: "";
     position: absolute;
     inset: 12px;
-    border: 1px solid rgba(255,255,255,.4);
+    border: 1px solid rgba(0,0,0,.4);
 }
 
 .initials {
@@ -349,7 +351,7 @@ section {
     font-size: 125px;
     font-weight: 700;
     letter-spacing: -15px;
-    color: var(--ink);
+    color: #111;
     z-index: 2;
 }
 
@@ -359,7 +361,7 @@ section {
     left: 25px;
     font-family: var(--mono);
     font-size: 9px;
-    color: var(--ink);
+    color: #111;
     letter-spacing: 2px;
 }
 
@@ -369,6 +371,7 @@ section {
     top: 15px;
     font-family: var(--mono);
     font-size: 10px;
+    color: #111;
 }
 
 .floating-label {
@@ -376,6 +379,7 @@ section {
     right: -5px;
     top: 25px;
     background: var(--lime);
+    color: #111;
     padding: 12px 17px;
     font-family: var(--mono);
     font-size: 9px;
@@ -386,8 +390,8 @@ section {
 /* MARQUEE */
 
 .marquee {
-    background: var(--ink);
-    color: white;
+    background: var(--orange);
+    color: #111;
     overflow: hidden;
     padding: 22px 0;
     white-space: nowrap;
@@ -399,11 +403,11 @@ section {
     animation: marquee 25s linear infinite;
     font-family: var(--display);
     font-size: 24px;
-    font-weight: 600;
+    font-weight: 700;
 }
 
 .marquee-track span:nth-child(even) {
-    color: var(--orange);
+    color: white;
 }
 
 @keyframes marquee {
@@ -429,7 +433,7 @@ section {
 }
 
 .about-text {
-    color: #686860;
+    color: #aaa99f;
     font-size: 15px;
     line-height: 2;
 }
@@ -441,22 +445,23 @@ section {
 .about-stamp {
     margin-top: 35px;
     display: inline-block;
-    border: 1px solid var(--ink);
+    border: 1px solid var(--line);
     padding: 13px 18px;
     font-family: var(--mono);
     font-size: 10px;
+    color: var(--lime);
     transform: rotate(-3deg);
 }
 
 /* EDUCATION */
 
 .education {
-    background: var(--ink);
-    color: white;
+    background: #141412;
+    color: var(--ink);
 }
 
 .education .section-meta {
-    color: #99998f;
+    color: var(--muted);
 }
 
 .education-grid {
@@ -473,7 +478,7 @@ section {
 }
 
 .edu-item {
-    border-top: 1px solid rgba(255,255,255,.2);
+    border-top: 1px solid var(--line);
     padding: 27px 0;
     display: grid;
     grid-template-columns: 100px 1fr;
@@ -492,7 +497,7 @@ section {
 }
 
 .edu-item p {
-    color: #a5a59c;
+    color: var(--muted);
     font-size: 12px;
     line-height: 1.8;
 }
@@ -517,7 +522,7 @@ section {
 
 .skill-item:hover {
     background: var(--lime);
-    color: var(--ink);
+    color: #111;
 }
 
 .skill-number {
@@ -567,7 +572,7 @@ section {
 }
 
 .project-card {
-    background: var(--paper);
+    background: var(--card);
     border: 1px solid var(--line);
     transition: .4s;
     overflow: hidden;
@@ -575,7 +580,8 @@ section {
 
 .project-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 18px 35px rgba(0,0,0,.08);
+    border-color: rgba(255,98,53,.55);
+    box-shadow: 0 18px 40px rgba(0,0,0,.3);
 }
 
 .project-card.featured {
@@ -595,23 +601,27 @@ section {
 
 .art-orange {
     background: var(--orange);
+    color: #111;
 }
 
 .art-dark {
-    background: #20201e;
-    color: white;
+    background: #252522;
+    color: var(--lime);
 }
 
 .art-lime {
     background: var(--lime);
+    color: #111;
 }
 
 .art-grey {
-    background: #d1d0c7;
+    background: #77766f;
+    color: white;
 }
 
 .art-purple {
-    background: #b5a4dc;
+    background: #8e7cae;
+    color: #111;
 }
 
 .art-symbol {
@@ -657,7 +667,7 @@ section {
 
 .project-content p {
     font-size: 13px;
-    color: #73736b;
+    color: #aaa99f;
     line-height: 1.8;
 }
 
@@ -670,6 +680,7 @@ section {
 
 .project-tags span {
     border: 1px solid var(--line);
+    color: #d1d0c8;
     padding: 7px 10px;
     font-family: var(--mono);
     font-size: 9px;
@@ -678,11 +689,11 @@ section {
 /* CERTIFICATES */
 
 .certificate-section {
-    background: var(--lime);
+    background: #171715;
 }
 
 .certificate-section .section-meta {
-    color: #51563b;
+    color: var(--muted);
 }
 
 .cert-grid {
@@ -693,17 +704,18 @@ section {
 }
 
 .cert-item {
-    background: rgba(255,255,255,.48);
+    background: #20201d;
     padding: 23px;
     display: flex;
     justify-content: space-between;
     gap: 15px;
-    border: 1px solid rgba(0,0,0,.12);
+    border: 1px solid var(--line);
     transition: .3s;
 }
 
 .cert-item:hover {
-    background: white;
+    background: #292923;
+    border-color: var(--lime);
     transform: translateX(5px);
 }
 
@@ -715,12 +727,13 @@ section {
 .cert-item p {
     font-family: var(--mono);
     font-size: 10px;
-    color: #666b50;
+    color: var(--muted);
 }
 
 .cert-index {
     font-family: var(--mono);
     font-size: 11px;
+    color: var(--lime);
 }
 
 /* LANGUAGES */
@@ -741,20 +754,21 @@ section {
 }
 
 .language-item:hover {
-    background: var(--ink);
-    color: white;
+    background: var(--lime);
+    color: #111;
+    border-color: var(--lime);
 }
 
 /* CONTACT */
 
 .contact {
-    background: var(--ink);
+    background: #050505;
     color: white;
     padding: 110px 0;
 }
 
 .contact .section-meta {
-    color: #99998f;
+    color: var(--muted);
 }
 
 .contact-title {
@@ -776,11 +790,11 @@ section {
     gap: 25px;
     margin-top: 55px;
     padding-top: 30px;
-    border-top: 1px solid rgba(255,255,255,.2);
+    border-top: 1px solid var(--line);
 }
 
 .contact-bottom p {
-    color: #a4a49b;
+    color: var(--muted);
     font-size: 13px;
     line-height: 1.8;
 }
@@ -792,7 +806,7 @@ section {
 }
 
 .contact-links a {
-    border: 1px solid rgba(255,255,255,.3);
+    border: 1px solid var(--line);
     padding: 13px 17px;
     font-size: 11px;
     transition: .3s;
@@ -801,16 +815,18 @@ section {
 .contact-links a:hover {
     background: var(--orange);
     border-color: var(--orange);
+    color: #111;
 }
 
 /* FOOTER */
 
 footer {
-    background: #10100e;
-    color: #8b8b80;
+    background: #050505;
+    color: var(--muted);
     padding: 22px 6%;
     display: flex;
     justify-content: space-between;
+    border-top: 1px solid var(--line);
     font-family: var(--mono);
     font-size: 10px;
 }
@@ -871,7 +887,7 @@ footer {
         top: 65px;
         left: 0;
         width: 100%;
-        background: var(--paper);
+        background: #141412;
         padding: 25px 7%;
         flex-direction: column;
         align-items: flex-start;
@@ -920,10 +936,6 @@ footer {
 
     .section-heading {
         letter-spacing: -3px;
-    }
-
-    .about-grid {
-        gap: 30px;
     }
 
     .skills-grid,
@@ -1251,8 +1263,6 @@ footer {
 
     <div class="project-grid">
 
-        <!-- PROJECT 01 -->
-
         <article class="project-card featured reveal">
 
             <div class="project-art art-orange">
@@ -1281,13 +1291,11 @@ footer {
                     <span>MySQL</span>
                 </div>
 
-                <p style="margin-top:20px;color:#e85a2b;font-size:11px;">
+                <p style="margin-top:20px;color:var(--orange);font-size:11px;">
                     Published in IJSREM
                 </p>
             </div>
         </article>
-
-        <!-- PROJECT 02 -->
 
         <article class="project-card reveal">
 
@@ -1319,8 +1327,6 @@ footer {
             </div>
         </article>
 
-        <!-- PROJECT 03 -->
-
         <article class="project-card reveal">
 
             <div class="project-art art-lime">
@@ -1350,8 +1356,6 @@ footer {
             </div>
         </article>
 
-        <!-- PROJECT 04 -->
-
         <article class="project-card reveal">
 
             <div class="project-art art-grey">
@@ -1380,8 +1384,6 @@ footer {
                 </div>
             </div>
         </article>
-
-        <!-- PROJECT 05 -->
 
         <article class="project-card reveal">
 
@@ -1424,7 +1426,7 @@ footer {
 
     <h2 class="section-heading">
         Knowledge<br>
-        <span>in progress.</span>
+        <span class="orange">in progress.</span>
     </h2>
 
     <div class="cert-grid">
